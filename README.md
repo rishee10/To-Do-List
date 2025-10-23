@@ -1,10 +1,10 @@
-📝 Flask To-Do List Application
+### 📝 Flask To-Do List Application
 
 A simple Flask-based To-Do List web application that allows users to add, edit, mark as complete, and delete tasks.
 Each task contains a title, description, and completion status.
 The project includes both REST API endpoints and a frontend HTML interface for easy interaction.
 
-🚀 Features
+### 🚀 Features
 
 ✅ Add new tasks
 ✅ Edit existing tasks
